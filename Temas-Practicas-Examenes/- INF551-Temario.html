@@ -1,0 +1,225 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Temario INF551 - Bases y Estructuras de IoT</title>
+    <style>
+        body { 
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; 
+            background-color: #f4f7f6; 
+            color: #333; 
+            line-height: 1.6; 
+            margin: 0; 
+            padding: 20px; 
+        }
+        .container { 
+            max-width: 800px; 
+            margin: auto; 
+            background: #fff; 
+            padding: 30px; 
+            border-radius: 8px; 
+            box-shadow: 0 4px 15px rgba(0,0,0,0.05); 
+        }
+        h1 { 
+            text-align: center; 
+            color: #2c3e50; 
+            border-bottom: 2px solid #3498db; 
+            padding-bottom: 10px; 
+            margin-bottom: 30px;
+        }
+        h2 { 
+            color: #34495e; 
+            margin-top: 30px; 
+            display: flex; 
+            align-items: center; 
+            font-size: 1.3em;
+            padding-bottom: 5px;
+            border-bottom: 1px solid #eee;
+        }
+        
+        /* Códigos de color por sección */
+        h2.hardware { color: #c0392b; border-bottom: 1px solid #fadbd8; } /* Rojo para Hardware Base */
+        h2.software { color: #2980b9; border-bottom: 1px solid #d4e6f1; } /* Azul para Programación/IDE */
+        h2.sensors { color: #27ae60; border-bottom: 1px solid #abebc6; }  /* Verde para Sensores y Actuadores */
+        h2.network { color: #8e44ad; border-bottom: 1px solid #d7bde2; }  /* Morado para Redes y Cloud */
+        
+        ul { 
+            list-style-type: none; 
+            padding-left: 25px; 
+        }
+        li { 
+            margin: 12px 0; 
+            display: flex; 
+            align-items: center; 
+            font-size: 1.05em;
+        }
+        .container > ul > li::before {
+            content: "•";
+            color: #3498db;
+            font-weight: bold;
+            display: inline-block; 
+            width: 1em;
+            margin-left: -1em;
+        }
+        .biblio { 
+            margin-top: 40px; 
+            padding-top: 20px; 
+            background: #f9f9f9;
+            padding: 20px;
+            border-radius: 8px;
+            border-left: 4px solid #2ecc71;
+        }
+        .biblio h2 {
+            border: none;
+            margin-top: 0;
+            color: #27ae60;
+        }
+        .biblio a { 
+            color: #2980b9; 
+            text-decoration: none; 
+            font-weight: bold;
+        }
+        .biblio a:hover { 
+            text-decoration: underline; 
+            color: #1a5276;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>INF551 - Bases y Estructuras de Internet de las Cosas (IoT)</h1>
+
+        <!-- Tema 1 -->
+        <h2 class="hardware">Tema 1: Electrónica Básica</h2>
+        <ul>
+            <li>¿Qué es electrónica?</li>
+            <li>¿Qué es Voltaje?</li>
+            <li>¿Qué es Corriente eléctrica?</li>
+            <li>¿Qué es Resistencia eléctrica?</li>
+            <li>¿Que es la ley de Ohm?</li>
+            <li>¿Qué es circuito electrónico?</li>
+            <li>¿Qué es un circuito Integrado?</li>
+            <li>Microcontrolador</li>
+            <li>Ejemplos de microcontroladores</li>
+        </ul>
+
+        <!-- Tema 2 -->
+        <h2 class="hardware">Tema 2: Fuentes de alimentación de ESP32</h2>
+        <ul>
+            <li>USB</li>
+            <li>Fuente de alimentación externa</li>
+            <li>Baterías</li>
+            <li>Fuentes de alimentación reguladas</li>
+        </ul>
+
+        <!-- Tema 3 -->
+        <h2 class="hardware">Tema 3: Placa de prototipado</h2>
+        <ul>
+            <li>¿Para qué se utiliza una placa de prototipado?</li>
+            <li>¿Cómo funciona una placa de prototipado?</li>
+            <li>Componentes de una placa de prototipado</li>
+            <li>¿Cómo utilizar una placa de prototipado?</li>
+            <li>Consejos para usar una placa de prototipado</li>
+        </ul>
+
+        <!-- Tema 4 -->
+        <h2 class="hardware">Tema 4: Uso del multímetro digital</h2>
+        <ul>
+            <li>4.1. Medición de Voltaje</li>
+            <li>4.2. Medición de Corriente</li>
+            <li>4.3. Medición de Resistencia</li>
+            <li>4.4. Otras Funciones Útiles</li>
+        </ul>
+
+        <!-- Tema 5 -->
+        <h2 class="software">Tema 5: Lenguaje de programación MicroPython</h2>
+        <ul>
+            <li>Relación entre Micropython y Python</li>
+            <li>Ventajas de usar Micropython</li>
+            <li>Aplicaciones de Micropython</li>
+            <li>Pasos para programar en Micropython</li>
+        </ul>
+
+        <!-- Tema 6 -->
+        <h2 class="software">Tema 6: Simuladores para el ESP32 y Micropython</h2>
+        
+        <!-- Tema 7 -->
+        <h2 class="software">Tema 7: Utilización de Thonny</h2>
+
+        <!-- Tema 8 -->
+        <h2 class="software">Tema 8: Programando con lenguaje Micropython</h2>
+        <ul>
+            <li>Tipos de datos</li>
+            <li>Variables en Micropython</li>
+            <li>Entrada y Salida de Datos</li>
+            <li>Los comentarios en Micropython</li>
+            <li>Operadores Aritméticos en Micropython</li>
+            <li>Operadores de asignación en Micropython</li>
+        </ul>
+
+        <!-- Tema 9 -->
+        <h2 class="sensors">Tema 9: Sensores y Actuadores</h2>
+        <ul>
+            <li>Librería machine.Pin</li>
+            <li>Display de 7 Segmentos</li>
+            <li>Descripción de la librería ADC</li>
+            <li>Descripción de la librería PWM</li>
+            <li>Funcionamiento de un servomotor</li>
+            <li>Funcionamiento de un motor DC</li>
+            <li>Sensor de temperatura</li>
+            <li>Sensor LDR</li>
+            <li>Sensor DHT11</li>
+            <li>Sensor ultrasonido</li>
+            <li>Funcionamiento de la pantalla LCD</li>
+            <li>Funcionamiento de I2C</li>
+            <li>Funciones y manejo del I2C en Micropython</li>
+            <li>Funcionamiento de la pantalla OLED</li>
+            <li>Funcionamiento Joystick</li>
+            <li>Funcionamiento Rele</li>
+        </ul>
+
+        <!-- Tema 10 -->
+        <h2 class="network">Tema 10: Descripción de la librería network</h2>
+        <ul>
+            <li>Ejemplo de scan de redes WiFi</li>
+            <li>Conectándose a la red WiFi</li>
+        </ul>
+
+        <!-- Tema 11 -->
+        <h2 class="network">Tema 11: Esp32 como Servidor web</h2>
+        <ul>
+            <li>Funciones cliente-servidor</li>
+            <li>Aplicaciones como cliente-servidor</li>
+        </ul>
+
+        <!-- Tema 12 -->
+        <h2 class="network">Tema 12: Esp32 y Firebase</h2>
+        <ul>
+            <li>Generando servidor json para conexión</li>
+            <li>Recepción de información desde Firebase</li>
+            <li>Envió de Archivos hacia Firebase</li>
+            <li>Aplicaciones</li>
+        </ul>
+
+        <!-- Tema 13 -->
+        <h2 class="network">Tema 13: Funcionamiento de servidor MQTT</h2>
+        <ul>
+            <li>Instalación Broker MQTT en la PC</li>
+            <li>Descripción de la librería umqtt</li>
+            <li>Aplicaciones</li>
+        </ul>
+
+        <!-- Bibliografía -->
+        <div class="biblio">
+            <h2>📚 Recursos Sugeridos</h2>
+            <ul style="list-style-type: none; padding-left: 0;">
+                <li>🐍 <a href="https://docs.micropython.org/" target="_blank">Documentación oficial de MicroPython</a></li>
+                <li>🛠️ <a href="https://wokwi.com/esp32" target="_blank">Wokwi: Simulador online de circuitos ESP32</a></li>
+                <li>💻 <a href="https://thonny.org/" target="_blank">Thonny Python IDE</a></li>
+                <li>📡 <a href="https://mqtt.org/" target="_blank">MQTT - The Standard for IoT Messaging</a></li>
+            </ul>
+        </div>
+    </div>
+</body>
+</html>
